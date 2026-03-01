@@ -26,11 +26,12 @@ I design and build modern, and scalable web applications with focus on **UI/UX, 
   <img src="https://skillicons.dev/icons?i=html,css,git,github,js,ts,react,nextjs,py,tailwind,php" />
 </p>
 
+<!--
 ## 🧩 What I’m Working On
 - 📦 Building polished frontend projects inspired by real-world products  
 - 🧠 Deepening my understanding of **animations (GSAP), 3D (Three.js), and architecture**
 - ✍🏿 Writing articles on [DEV.to](https://dev.to/lawaniej)
-
+--> 
 
 ## 💡 Fun Facts & Hobbies
 - 🎓 Currently wrapping up my **finals**
