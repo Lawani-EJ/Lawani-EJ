@@ -36,10 +36,10 @@ I design and build modern, and scalable web applications with focus on **UI/UX, 
 ## 💡 Fun Facts & Hobbies
 - 🎓 Currently wrapping up my **finals**
 - 🍜 I cook (yes, actual good food)
-- 💪 Gym enthusiast
+- 💪 Loves the gym 
 - 📚 Manga & comics addict
 - 🎧 Music keeps me focused while coding
-- 🎮 Casual gamer
+- 🎮 Casual gaming 
 - 🧑🏿‍🍳 **Bleach** is my favorite anime 🔥
 
 
